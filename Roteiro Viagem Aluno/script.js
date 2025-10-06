@@ -6,7 +6,7 @@ const generatebtn = document.getElementById('generate-btn ');
 const loader = document.getElementById('loader');
 const resultadoDiv = document.getElementById('resultado');
 
-const API_KEY = 'AIzaSyDSk_zEVMA39D-JAti1FPLZ_JUMLov4lS4'; // Substitua pela sua chave de API
+const API_KEY = ''; // sua chave de API
 const API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}';
 
 
