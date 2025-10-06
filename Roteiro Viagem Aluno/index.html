@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Roteiros de Viagem IA</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✈️ Gerador de Roteiros IA</h1>
+            <p>Descreva seu destino dos sonhos e deixe a inteligência artificial planejar sua viagem!</p>
+        </header>
+
+        <main>
+            <form id="roteiro-form">
+                <div class="form-group">
+                    <label for="destino">Destino (Cidade ou País):</label>
+                    <input type="text" id="destino" placeholder="Ex: Tóquio, Japão" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dias">Duração da Viagem (em dias):</label>
+                    <input type="number" id="dias" min="1" max="30" placeholder="Ex: 7" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="interesses">Principais Interesses:</label>
+                    <input type="text" id="interesses" placeholder="Ex: Cultura, Gastronomia, Tecnologia" required>
+                </div>
+
+                <button type="submit" id="generate-btn">Gerar Roteiro</button>
+            </form>
+
+            <section class="resultado-container">
+                <h2>Seu Roteiro Personalizado</h2>
+                <div id="loader" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Gerando seu roteiro... Isso pode levar alguns segundos.</p>
+                </div>
+                <div id="resultado">
+                    <p class="placeholder">Seu roteiro de viagem aparecerá aqui...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>App integrado com Gemini</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
